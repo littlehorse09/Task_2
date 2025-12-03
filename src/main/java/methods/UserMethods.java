@@ -41,7 +41,7 @@ public class UserMethods {
     }
 
     @Step("Изменение данных пользователя (без авторизации)")
-    public Response updateUser(User user) {
+    public Response updateUserUnauthorized(User user) {
         return given()
                 .baseUri(Constants.BURGERS_URL)
                 .contentType(ContentType.JSON)
@@ -60,7 +60,7 @@ public class UserMethods {
     }
 
     @Step("Получение данных пользователя (без авторизации)")
-    public Response getUser() {
+    public Response getUserUnauthorized() {
         return given()
                 .baseUri(Constants.BURGERS_URL)
                 .when()
