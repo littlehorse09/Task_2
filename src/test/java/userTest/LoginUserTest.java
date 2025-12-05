@@ -1,10 +1,12 @@
 package userTest;
+
 import methods.UserMethods;
 import models.UserLogin;
 import io.qameta.allure.Description;
 import org.apache.commons.lang3.RandomStringUtils;
 import org.junit.jupiter.api.*;
 import io.restassured.response.Response;
+
 import static org.hamcrest.Matchers.*;
 
 @Tag("user")
