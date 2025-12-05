@@ -11,7 +11,7 @@ import static org.hamcrest.Matchers.*;
 
 @Tag("user")
 @DisplayName("Создание пользователя")
-public class CreateUserTests {
+public class CreateUserTest {
 
     private final UserMethods userMethods = new UserMethods();
 
